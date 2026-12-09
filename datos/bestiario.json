@@ -1,1 +1,9 @@
-[]
+[{
+    "nombre": "Nothic",
+    "tipo": "Aberracion",
+    "tamano": "MEDIANO",
+    "vd": "2",
+    "imagen": "img/archivo.webp",
+    "descubierto": false,
+    "descripcion": "Los Nothics son criaturas de aspecto grotesco y retorcido, antiguamente practicantes de magia que, en su afán de conocimientos arcanos prohibidos, fueron maldecidos con una forma monstruosa. Ahora, con una piel correosa y un único y enorme ojo vigilante, los Nothics vagan por las profundidades de las ruinas y cavernas, devorando carne y obsesionados con descubrir secretos de otros seres. Su ojo único no solo es intimidante, sino que posee una mirada mágica capaz de corroer la carne y desentrañar los pensamientos y miedos más profundos de quienes lo enfrentan. Aunque inteligentes y dotados de un oscuro conocimiento arcano, los Nothics han perdido todo rastro de su antigua humanidad, convirtiéndose en meros vestigios de curiosidad arcana transformada en locura."
+  }]
