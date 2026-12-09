@@ -1,34 +1,40 @@
-// Categorías base del bestiario (mismo orden que tu referencia)
+// Categorías base del bestiario
 const BASE_CATEGORIES = [
   { id: "Todas", label: "Todas", icon: "⊞" },
-  { id: "Bestias", label: "Bestias", icon: "🐾" },
-  { id: "Constructos", label: "Constructos", icon: "⚙️" },
-  { id: "Dragones", label: "Dragones", icon: "🐉" },
-  { id: "Elementales", label: "Elementales", icon: "🔥" },
-  { id: "Feéricos", label: "Feéricos", icon: "✨" },
-  { id: "Infernales", label: "Infernales", icon: "😈" },
-  { id: "Humanoides", label: "Humanoides", icon: "👤" },
-  { id: "Monstruosidades", label: "Monstruosidades", icon: "👁️" },
+  { id: "Aberración", label: "Aberración", icon: "🦑" },
+  { id: "Bestia", label: "Bestia", icon: "🐾" },
+  { id: "Celestial", label: "Celestial", icon: "👼" },
+  { id: "Cienos", label: "Cienos", icon: "🦠" },
+  { id: "Constructo", label: "Constructo", icon: "⚙️" },
+  { id: "Demonio", label: "Demonio", icon: "😈" },
+  { id: "Dragón", label: "Dragón", icon: "🐉" },
+  { id: "Elemental", label: "Elemental", icon: "🔥" },
+  { id: "Fey", label: "Fey", icon: "✨" },
+  { id: "Gigante", label: "Gigante", icon: "🗿" },
+  { id: "Humanoide", label: "Humanoide", icon: "👤" },
+  { id: "Monstruosidad", label: "Monstruosidad", icon: "👁️" },
+  { id: "No muerto", label: "No muerto", icon: "💀" },
   { id: "Plantas", label: "Plantas", icon: "🌿" },
-  { id: "No muertos", label: "No muertos", icon: "💀" }
+  { id: "Calamidades", label: "Calamidades", icon: "☄️" }
 ];
 
-// Diccionarios para traducir automáticamente JSONs exportados de Foundry VTT (D&D 5e / PF2e)
+// Diccionario para traducir automáticamente JSONs exportados de Foundry VTT (D&D 5e / PF2e)
 const VTT_TYPE_MAP = {
-  beast: "Bestias", animal: "Bestias",
-  construct: "Constructos",
-  dragon: "Dragones",
-  elemental: "Elementales",
-  fey: "Feéricos",
-  fiend: "Infernales", demon: "Infernales", devil: "Infernales",
-  humanoid: "Humanoides",
-  monstrosity: "Monstruosidades",
+  aberration: "Aberración",
+  beast: "Bestia", animal: "Bestia",
+  celestial: "Celestial",
+  ooze: "Cienos",
+  construct: "Constructo",
+  fiend: "Demonio", demon: "Demonio", devil: "Demonio",
+  dragon: "Dragón",
+  elemental: "Elemental",
+  fey: "Fey",
+  giant: "Gigante",
+  humanoid: "Humanoide",
+  monstrosity: "Monstruosidad",
+  undead: "No muerto",
   plant: "Plantas", fungus: "Plantas",
-  undead: "No muertos",
-  aberration: "Aberraciones",
-  celestial: "Celestiales",
-  giant: "Gigantes",
-  ooze: "Cienos"
+  calamity: "Calamidades", calamidad: "Calamidades"
 };
 
 const VTT_SIZE_MAP = {
