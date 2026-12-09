@@ -262,7 +262,7 @@ function renderGrid() {
       `;
     }
 
-    const vdBadge = item.vd ? `<span class="card-vd">VD ${item.vd}</span>` : "";
+    const vdBadge = item.vd ? `<span class="card-vd">CR ${item.vd}</span>` : "";
     const imgHtml = item.imagen
       ? `<img src="${item.imagen}" alt="${item.nombre}" loading="lazy" />`
       : `<span style="font-size:2rem; opacity:0.35;">🐺</span>`;
@@ -324,7 +324,7 @@ function renderDetail() {
       ${item.tamano ? `<div class="detail-size">${item.tamano}</div>` : ""}
       <div class="detail-tags">
         <span class="tag-pill">${item.tipo}</span>
-        ${item.vd ? `<span class="tag-pill">VD ${item.vd}</span>` : ""}
+        ${item.vd ? `<span class="tag-pill">CR ${item.vd}</span>` : ""}
       </div>
       <div class="detail-desc">${formattedDesc}</div>
     </div>
