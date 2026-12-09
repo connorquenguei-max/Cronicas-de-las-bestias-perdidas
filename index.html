@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaña - WOLFPACK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="top-bar">
+    <div class="brand">
+      <span class="brand-icon">🩸</span>
+      <h1>CAMPAÑA - <span>WOLFPACK</span></h1>
+      <div class="discovered-counter" id="discovered-counter">Descubiertas: 0 / 0</div>
+    </div>
+
+    <div class="controls">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Buscar por nombre..." autocomplete="off" />
+      </div>
+
+      <div class="sort-box">
+        <label for="sort-select">Ordenar por</label>
+        <select id="sort-select">
+          <option value="name-asc">Nombre (A–Z)</option>
+          <option value="name-desc">Nombre (Z–A)</option>
+          <option value="vd-asc">VD (Menor a Mayor)</option>
+          <option value="vd-desc">VD (Mayor a Menor)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- PESTAÑAS PRINCIPALES -->
+  <nav class="tabs-bar" id="tabs-bar">
+    <button class="tab-btn active" data-tab="bestiario">BESTIARIO <span class="badge" id="count-bestiario">0</span></button>
+    <button class="tab-btn" data-tab="deidades">DEIDADES <span class="badge" id="count-deidades">0</span></button>
+    <button class="tab-btn" data-tab="lugares">LUGARES <span class="badge" id="count-lugares">0</span></button>
+    <button class="tab-btn" data-tab="personajes">PERSONAJES <span class="badge" id="count-personajes">0</span></button>
+    <button class="tab-btn" data-tab="historia">HISTORIA <span class="badge" id="count-historia">0</span></button>
+  </nav>
+
+  <!-- CONTENEDOR PRINCIPAL (3 COLUMNAS) -->
+  <main class="codex-layout">
+    
+    <!-- COLUMNA IZQUIERDA: FILTROS -->
+    <aside class="sidebar" id="sidebar">
+      <ul class="category-list" id="category-list">
+        <!-- Se genera dinámicamente desde app.js -->
+      </ul>
+    </aside>
+
+    <!-- COLUMNA CENTRAL: GRILLA DE TARJETAS -->
+    <section class="grid-section">
+      <div class="grid-header">
+        <span id="grid-count">0 fichas</span>
+      </div>
+      <div class="cards-grid" id="cards-grid">
+        <!-- Tarjetas generadas dinámicamente -->
+      </div>
+    </section>
+
+    <!-- COLUMNA DERECHA: PANEL DE DETALLE -->
+    <aside class="detail-panel" id="detail-panel">
+      <div class="detail-empty">
+        <span class="detail-empty-icon">🐺</span>
+        <p>Selecciona una ficha del códice para inspeccionar sus registros.</p>
+      </div>
+    </aside>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
