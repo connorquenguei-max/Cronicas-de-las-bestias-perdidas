@@ -1,1 +1,9 @@
-[]
+[{
+    "nombre": "Bandido",
+    "tipo": "Humanoide",
+    "tamano": "MEDIANO",
+    "vd": "2",
+    "imagen": "img/Bandit.webp",
+    "descubierto": true,
+    "descripcion": "Forajidos, desertores y oportunistas que subsisten asaltando caminos comerciales, caravanas y asentamientos aislados. Suelen vestir armaduras de cuero desgastadas, capas oscuras para ocultarse en el terreno y portar armas prácticas y fáciles de conseguir, como hachas de mano, arcos cortos, hondas o dagas.\nHábitat: Rutas comerciales, bosques densos, pasos de montaña y ruinas cercanas a pueblos.\nTácticas: Evitan el combate justo. Prefieren emboscar desde cobertura o terreno elevado, intimidar a sus víctimas para obtener el botín sin pelear y flanquear a los objetivos más vulnerables.\nComportamiento: Buscan oro y suministros, no gloria. Si sufren bajas rápidas o se topan con resistencia organizada, suelen dispersarse, huir o rendirse."
+  }]
