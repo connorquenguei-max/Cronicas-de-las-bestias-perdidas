@@ -87,4 +87,13 @@
     "imagen": "img/Giant spider.jpg",
     "descubierto": true,
     "descripcion": "Arácnidos depredadores del tamaño de un perro grande o un poni, cubiertos de quitina oscura y cerdas sensoriales capaces de detectar la más mínima vibración en el suelo o en sus hilos. Sus ojos brillantes reflejan la luz tenue de las sombras y sus quelíceros inyectan un veneno debilitante diseñado para someter con rapidez a sus presas.\nHábitat: Cavernas, bosques sombríos, ruinas abandonadas, sótanos antiguos y túneles subterráneos.\nTacticas: ejen telarañas espesas en pasajes estrechos o descienden silenciosamente desde el techo para emboscar. Buscan inmovilizar a sus objetivos lanzando redes pegajosas a distancia y luego acercarse para morder e inocular su veneno, trepando fuera del alcance cuerpo a cuerpo si el combate se complica. \nComportamiento: Cazadoras pacientes, solitarias y territoriales, aunque a veces comparten guaridas extensas si abundan las presas. Suelen envolver en seda a las víctimas incapacitadas para arrastrarlas a su nido y conservarlas como alimento."
+  },
+    {
+    "nombre": "Goblin Comando",
+    "tipo": "Humanoide",
+    "tamano": "PEQUEÑO",
+    "vd": "1",
+    "imagen": "img/goblin commando.webp",
+    "descubierto": true,
+    "descripcion": "Guerreros de élite, exploradores y hostigadores que forman la vanguardia de las tribus goblin. Suelen ser más disciplinados, audaces y mejor equipados que los saqueadores comunes: visten armaduras de cuero tachonado, portan arcos cortos y empuñan el característico cortacaballos (un arma de asta diseñada específicamente para derribar jinetes), a menudo montados sobre perros goblin o lobos.\nHábitat: Campamentos tribales, bosques densos, pantanos, ruinas fronterizas y caminos donde preparan emboscadas a caravanas o patrullas.\nTacticas: Aprovechan su movilidad y alcance para hostigar sin quedar expuestos. Suelen disparar flechas desde cobertura o desde sus monturas, y cuando pasan al cuerpo a cuerpo usan su arma de asta para mantener a distancia a los enemigos, derribar monturas y reposicionarse con rapidez si intentan rodearlos.\nComportamiento: Orgullosos, temerarios y fanáticos del fuego y el caos controlado. Disfrutan demostrando su superioridad sobre otros goblins, pero mantienen el instinto de supervivencia de su especie: si el combate se vuelve claramente desfavorable o pierden a su líder, se repliegan para reagruparse y atacar de nuevo desde las sombras."
   }]
