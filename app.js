@@ -176,7 +176,7 @@ function normalizeEntry(raw, index) {
 
 // Carga los JSON de la carpeta /datos
 async function loadAllData() {
-  const tabs = ["bestiario", "deidades", "lugares", "personajes", "historia"];
+  const tabs = ["bestiario", "deidades", "lugares", "personajes", "historia", "party"];
 
   await Promise.all(
     tabs.map(async (tab) => {
