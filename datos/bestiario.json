@@ -24,4 +24,31 @@
     "imagen": "img/Cultista de Deskari.jpg",
     "descubierto": true,
     "descripcion": "Fanáticos devotos del Señor Demonio de las Langostas, dedicados a propagar plagas, descomposición y el caos abisal. Suelen vestir túnicas harapientas de tonos oscuros o verdosos, máscaras con motivos insectoides y empuñar guadañas —el arma predilecta de su patrón—, a menudo rodeados por el zumbido persistente de moscas y sabandijas.\nHábitat: Ruinas profanadas, catacumbas, cavernas subterráneas, células clandestinas en ciudades y regiones afectadas por la corrupción abisal.\nTácticas: Combaten con fervor imprudente, buscando flanquear a sus enemigos para aprovechar el daño devastador de sus guadañas. Los iniciados más avanzados emplean magia divina profana para convocar enjambres, contagiar enfermedades o debilitar a sus rivales antes de cargar al cuerpo a cuerpo.\nComportamiento: Desprecian la civilización y el orden, venerando la podredumbre y la hambruna como bendiciones. Raramente se rinden; prefieren luchar hasta la muerte o sacrificarse para completar un ritual antes que ser capturados."
+  },
+    {
+    "nombre": "Leshy de Hongo",
+    "tipo": "Hongo",
+    "tamano": "PEQUEÑO",
+    "vd": "2",
+    "imagen": "img/fungus leshy.jpg",
+    "descubierto": true,
+    "descripcion": "Pequeños espíritus de la naturaleza encarnados en cuerpos de setas, micelio y materia orgánica en descomposición. Suelen tener una complexión rechoncha, extremidades fibrosas y un gran sombrero fúngico que les sirve de cabeza, desprendiendo un suave olor a tierra húmeda.\nHábitat: Cavernas húmedas, sotobosques umbríos, pantanos y ruinas donde abunda la sombra y la madera podrida.\nTácticas: Aprovechan su tamaño y apariencia para camuflarse entre cúmulos de hongos comunes y emboscar intrusos. Combaten lanzando cápsulas de esporas a distancia y, al caer derrotados, estallan en una nube espesa que nubla la vista de sus atacantes.\nComportamiento: No son malvados, pero sí territoriales y reservados. Protegen el ciclo natural de la descomposición y desconfían de los forasteros que perturban sus dominios, aunque pueden mostrarse cooperativos con druidas o viajeros respetuosos con la naturaleza."
+  },
+    {
+    "nombre": "Cienpies Gigante",
+    "tipo": "Animal",
+    "tamano": "MEDIANO",
+    "vd": "-1",
+    "imagen": "img/Centipede.png",
+    "descubierto": true,
+    "descripcion": "Artrópodos descomunales de varios pies de largo, cubiertos por un caparazón quitinoso segmentado y decenas de patas que les permiten desplazarse con inquietante rapidez. Sus mandíbulas delanteras inyectan un veneno potente capaz de debilitar y entumecer rápidamente a sus presas.\nHábitat: Cavernas húmedas, alcantarillas, sótanos abandonados, ruinas subterráneas y bosques densos con abundante hojarasca.\nTácticas: Son depredadores de emboscada que aprovechan su capacidad para trepar por muros y techos, dejándose caer sobre objetivos desprevenidos. Buscan morder de inmediato para inocular su veneno y desgastar a su víctima mientras esquivan golpes entre grietas o escombros.\nComportamiento: Actúan puramente por instinto y hambre. Suelen rehuir la luz brillante y el fuego, pero atacan con ferocidad si se sienten acorralados, si perciben vibraciones cerca de su nido o si detectan una presa fácil."
+  },
+    {
+    "nombre": "Cucaracha Gigante",
+    "tipo": "Animal",
+    "tamano": "MEDIANO",
+    "vd": "1",
+    "imagen": "img/Giant cucachacha.jpeg",
+    "descubierto": true,
+    "descripcion": "Insectos carroñeros del tamaño de un perro pequeño, protegidos por un caparazón quitinoso pardo y brillante, antenas largas en constante movimiento y patas espinosas. Suelen desprender un olor aceitoso y rancio, y poseen alas que les permiten realizar vuelos cortos y torpes cuando necesitan escapar.\nHábitat: Alcantarillas, basurales, sótanos húmedos, criptas, cavernas y ruinas oscuras con restos orgánicos.\nTácticas: Evitan el enfrentamiento directo si tienen salida, pero cuando se ven acorraladas o defienden una fuente de alimento, atacan en grupo usando sus mandíbulas y su agilidad para trepar por muros y rodear a sus presas. Si sufren daño severo o quedan expuestas a luz intensa, suelen dispersarse rápidamente.\nComportamiento: Son carroñeras oportunistas y sumamente resistentes a la suciedad y a las enfermedades. Rara vez cazan presas grandes y sanas por sí solas, pero no dudan en abalanzarse sobre criaturas heridas, dormidas o debilitadas."
   }]
