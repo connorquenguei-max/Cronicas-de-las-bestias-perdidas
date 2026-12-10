@@ -6,4 +6,22 @@
     "imagen": "img/Bandit.webp",
     "descubierto": true,
     "descripcion": "Forajidos, desertores y oportunistas que subsisten asaltando caminos comerciales, caravanas y asentamientos aislados. Suelen vestir armaduras de cuero desgastadas, capas oscuras para ocultarse en el terreno y portar armas prácticas y fáciles de conseguir, como hachas de mano, arcos cortos, hondas o dagas.\nHábitat: Rutas comerciales, bosques densos, pasos de montaña y ruinas cercanas a pueblos.\nTácticas: Evitan el combate justo. Prefieren emboscar desde cobertura o terreno elevado, intimidar a sus víctimas para obtener el botín sin pelear y flanquear a los objetivos más vulnerables.\nComportamiento: Buscan oro y suministros, no gloria. Si sufren bajas rápidas o se topan con resistencia organizada, suelen dispersarse, huir o rendirse."
+  },
+    {
+    "nombre": "Leshy de hongo marchito",
+    "tipo": "Hongo",
+    "tamano": "PEQUEÑO",
+    "vd": "3",
+    "imagen": "img/Blighted fungus leshy.webp",
+    "descubierto": true,
+    "descripcion": "Pequeños espíritus de la naturaleza corrompidos por plagas, energía necrótica o terrenos profanados, encarnados en cuerpos fúngicos enfermizos. Sus sombreros presentan manchas oscuras, grietas supurantes y un olor dulzón a podredumbre, desprendiendo constantemente una fina bruma de esporas tóxicas.\nHábitat: Cavernas húmedas, pantanos estancados, bosques enfermos y ruinas contaminadas por magia corrupta o descomposición antinatural.\nTácticas: Se camuflan entre cúmulos de hongos comunes para emboscar a intrusos. Atacan a corta y media distancia lanzando cápsulas de esporas y liberan nubes nocivas que enferman o debilitan a sus presas; al morir, suelen estallar en una última nube pestilente.\nComportamiento: A diferencia de los leshys comunes que protegen el ciclo natural, buscan propagar la plaga y el deterioro. Suelen ser territoriales, erráticos y hostiles ante cualquier forma de vida sana."
+  },
+    {
+    "nombre": "Cultista de Deskari",
+    "tipo": "Humanoide",
+    "tamano": "MEDIANO",
+    "vd": "2",
+    "imagen": "img/Cultista de Deskari.jpg",
+    "descubierto": true,
+    "descripcion": "Fanáticos devotos del Señor Demonio de las Langostas, dedicados a propagar plagas, descomposición y el caos abisal. Suelen vestir túnicas harapientas de tonos oscuros o verdosos, máscaras con motivos insectoides y empuñar guadañas —el arma predilecta de su patrón—, a menudo rodeados por el zumbido persistente de moscas y sabandijas.\nHábitat: Ruinas profanadas, catacumbas, cavernas subterráneas, células clandestinas en ciudades y regiones afectadas por la corrupción abisal.\nTácticas: Combaten con fervor imprudente, buscando flanquear a sus enemigos para aprovechar el daño devastador de sus guadañas. Los iniciados más avanzados emplean magia divina profana para convocar enjambres, contagiar enfermedades o debilitar a sus rivales antes de cargar al cuerpo a cuerpo.\nComportamiento: Desprecian la civilización y el orden, venerando la podredumbre y la hambruna como bendiciones. Raramente se rinden; prefieren luchar hasta la muerte o sacrificarse para completar un ritual antes que ser capturados."
   }]
