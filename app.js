@@ -85,7 +85,8 @@ const state = {
     deidades: [],
     lugares: [],
     personajes: [],
-    historia: []
+    historia: [],
+    party: []
   }
 };
 
