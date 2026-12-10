@@ -50,7 +50,7 @@
     "tamano": "LA REINA VAMPIRO, SEÑORA DEMONIACA DE LA SANGRE, EL CANIBALISMO Y LOS VAMPIROS",
     "imagen": "img/Zura.webp",
     "simbolo": "img/Zura simbol.png",
-    "descubierto": false,
+    "descubierto": true,
     "descripcion": "Apariencia:Se manifiesta como una mujer de belleza sobrenatural, piel pálida, ojos rojos brillantes, colmillos afilados, cuernos curvos y enormes alas de murciélago. Suele vestir ropajes aristocráticos oscuros teñidos de carmesí o aparecer cubierta de sangre. Antes de ser una Señora Demoníaca, Zura fue una reina mortal del antiguo imperio de Azlant. Obsesionada con la juventud eterna y los placeres prohibidos, se sumergió en rituales de sangre y canibalismo, convirtiéndose en la primera vampira conocida. Tras su muerte final, su alma descendió al Abismo, donde su apetito insaciable la elevó al rango de Señora Demoníaca. Es venerada por vampiros, dhampiros, caníbales y nobles decadentes que buscan la inmortalidad o emociones extremas. Sus cultos suelen ocultarse bajo la fachada de salones aristocráticos exclusivos y sociedades secretas en regiones como Ustalav, Cheliax y Geb. Sus santuarios rara vez parecen templos tradicionales; suelen ser mansiones lujosas, salones de baile subterráneos o criptas decoradas con terciopelo rojo, espejos rotos y copas de plata.\nEdictos: Consumir sangre; entregarse a los placeres carnales y la decadencia; crear o ayudar a los vampiros.\nAnatemas: Destruir a un vampiro; rechazar una ofrenda de sangre o privarte deliberadamente de los placeres de la carne."
   },
    {
@@ -59,7 +59,7 @@
     "tamano": "LA SABIA, PATRONA DE LOS JOYEROS Y MAGOS ELFICOS",
     "imagen": "img/Yuelral.jpg",
     "simbolo": "img/Yuelral simbol.jpg",
-    "descubierto": false,
+    "descubierto": true,
     "descripcion": "Apariencia:Suele manifestarse como una elfa de aspecto sereno y atemporal, vestida con túnicas elegantes adornadas con cristales tallados y gemas que brillan con luz propia. Lleva herramientas de joyería y un foco arcano, irradiando paciencia y claridad mental. Yuelral enseña que la magia arcana, la primal y la divina no son fuerzas opuestas, sino distintas facetas de una misma armonía universal. Para sus fieles, crear un objeto mágico, tallar una gema o lanzar un conjuro son actos de respeto hacia el mundo natural, nunca una forma de dominarlo a la fuerza. Es venerada principalmente por elfos magos, druidas, alquimistas, joyeros y artesanos. Un rasgo muy importante de su fe es que acoge abiertamente a los semielfos (aiuvarin) y a no-elfos, sirviendo a menudo como un puente cultural para quienes buscan aprender magia élfica sin ser rechazados por los sectores más tradicionalistas de Kyonin. Sus santuarios suelen integrarse con el entorno natural: torres de cristal y madera viva, talleres luminosos en claros del bosque o cuevas de cuarzo donde se enseña tanto magia como oficios manuales.\nEdictos: Practicar y perfeccionar la magia y la artesanía; usar la magia de forma responsable y en armonía con la naturaleza; compartir el conocimiento y guiar a otros en su aprendizaje.\nAnatemas: Abusar de la magia para dañar a inocentes o a la naturaleza; destruir obras de artesanía o magia sin una razón justa; negar conocimiento mágico a quienes lo buscan con buenas intenciones."
   }
 ]
