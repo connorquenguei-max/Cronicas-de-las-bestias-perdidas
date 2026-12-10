@@ -508,3 +508,43 @@ body {
   padding: 5px;
   box-shadow: 0 0 12px var(--blood-glow);
 }
+
+/* === ZOOM / LIGHTBOX DE IMÁGENES === */
+.detail-hero img,
+.detail-symbol {
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+.detail-symbol:hover {
+  transform: scale(1.08);
+}
+
+#img-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 3, 4, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  cursor: zoom-out;
+  padding: 24px;
+}
+
+#img-lightbox.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#img-lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border: 2px solid var(--blood-main);
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.95);
+}
