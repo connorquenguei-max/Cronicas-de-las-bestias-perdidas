@@ -340,7 +340,7 @@ function renderDetail() {
       <div class="detail-empty">
         <span class="detail-empty-icon">🔒</span>
         <h2 class="detail-title" style="font-size:1.3rem;">???</h2>
-        <p style="margin-top:8px;">La manada aún no ha descubierto suficiente información sobre este registro.</p>
+        <p style="margin-top:8px;">Oaken Blades aún no ha descubierto suficiente información sobre este registro.</p>
       </div>`;
     return;
   }
