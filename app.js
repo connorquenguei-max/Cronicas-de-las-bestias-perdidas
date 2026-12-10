@@ -402,3 +402,31 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
 
 // INICIAR
 loadAllData();
+
+// === ZOOM / LIGHTBOX DE IMÁGENES ===
+(() => {
+  const overlay = document.createElement("div");
+  overlay.id = "img-lightbox";
+  overlay.innerHTML = `<img id="img-lightbox-pic" src="" alt="Vista ampliada" />`;
+  document.body.appendChild(overlay);
+
+  const pic = document.getElementById("img-lightbox-pic");
+
+  // Abrir al hacer clic en la imagen principal o el símbolo del panel derecho
+  document.addEventListener("click", (e) => {
+    if (e.target.matches(".detail-hero img, .detail-symbol")) {
+      pic.src = e.target.src;
+      overlay.classList.add("active");
+    }
+  });
+
+  // Cerrar al hacer clic en cualquier parte
+  overlay.addEventListener("click", () => {
+    overlay.classList.remove("active");
+  });
+
+  // Cerrar con la tecla Escape
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") overlay.classList.remove("active");
+  });
+})();
