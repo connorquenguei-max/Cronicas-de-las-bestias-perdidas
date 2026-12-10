@@ -51,4 +51,22 @@
     "imagen": "img/Giant cucachacha.jpeg",
     "descubierto": true,
     "descripcion": "Insectos carroñeros del tamaño de un perro pequeño, protegidos por un caparazón quitinoso pardo y brillante, antenas largas en constante movimiento y patas espinosas. Suelen desprender un olor aceitoso y rancio, y poseen alas que les permiten realizar vuelos cortos y torpes cuando necesitan escapar.\nHábitat: Alcantarillas, basurales, sótanos húmedos, criptas, cavernas y ruinas oscuras con restos orgánicos.\nTácticas: Evitan el enfrentamiento directo si tienen salida, pero cuando se ven acorraladas o defienden una fuente de alimento, atacan en grupo usando sus mandíbulas y su agilidad para trepar por muros y rodear a sus presas. Si sufren daño severo o quedan expuestas a luz intensa, suelen dispersarse rápidamente.\nComportamiento: Son carroñeras oportunistas y sumamente resistentes a la suciedad y a las enfermedades. Rara vez cazan presas grandes y sanas por sí solas, pero no dudan en abalanzarse sobre criaturas heridas, dormidas o debilitadas."
+  },
+    {
+    "nombre": "Águila Gigante",
+    "tipo": "Bestia",
+    "tamano": "ENORME",
+    "vd": "3",
+    "imagen": "img/Giant eagle.png",
+    "descubierto": true,
+    "descripcion": "Aves rapaces majestuosas de envergadura descomunal, dotadas de un intelecto agudo comparable al de muchos humanoides. Poseen un plumaje denso en tonos pardos, dorados o blancos, ojos penetrantes capaces de detectar presas a gran distancia y garras lo bastante fuertes como para aferrar y levantar a un guerrero con armadura.\nHábitat: Cumbres montañosas inaccesibles, acantilados elevados, mesetas ventosas y bosques antiguos de árboles colosales.\nTácticas: Dominan el combate aéreo. Suelen atacar en picada desde las alturas para desgarrar con sus garras y pico, aprovechando su velocidad para retirarse fuera del alcance cuerpo a cuerpo. Si combaten en pareja o bandada, coordinan sus pasadas para desorientar o derribar enemigos desde lugares altos.\nComportamiento: Son orgullosas, territoriales y profundamente protectoras de sus nidos y crías. Aunque desconfían de los intrusos, no son bestias salvajes sin razón: valoran el honor, suelen comprender idiomas como el silvano o el aurano y en ocasiones forjan alianzas con druidas, exploradores o comunidades que respetan sus territorios."
+  },
+    {
+    "nombre": "Mosca Gigante",
+    "tipo": "Animal",
+    "tamano": "MEDIANO",
+    "vd": "1",
+    "imagen": "img/Giant fly.png",
+    "descubierto": true,
+    "descripcion": "Insectos voladores del tamaño de un perro grande, con enormes ojos compuestos iridiscentes, alas membranosas que producen un zumbido penetrante y un cuerpo cubierto de cerdas oscuras. Sus patas y su probóscide suelen estar impregnadas de inmundicia, lo que las convierte en portadoras frecuentes de infecciones y enfermedades.\nHábitat: Pantanos, basurales, alcantarillas, campos de batalla recientes y cavernas húmedas con restos en descomposición.\nTácticas: Aprovechan su velocidad aérea para hostigar desde las alturas y lanzarse en picada sobre objetivos aislados o debilitados. Atacan con su mordisco infeccioso y se repliegan volando fuera del alcance cuerpo a cuerpo si encuentran resistencia firme.\nComportamiento: Son carroñeras voraces guiadas por el olor a putrefacción y sangre. Aunque prefieren alimentarse de cadáveres, no dudan en abalanzarse sobre criaturas heridas o agotadas, y suelen reunirse en pequeños grupos alrededor de una misma fuente de alimento."
   }]
