@@ -69,4 +69,13 @@
     "imagen": "img/Giant fly.png",
     "descubierto": true,
     "descripcion": "Insectos voladores del tamaño de un perro grande, con enormes ojos compuestos iridiscentes, alas membranosas que producen un zumbido penetrante y un cuerpo cubierto de cerdas oscuras. Sus patas y su probóscide suelen estar impregnadas de inmundicia, lo que las convierte en portadoras frecuentes de infecciones y enfermedades.\nHábitat: Pantanos, basurales, alcantarillas, campos de batalla recientes y cavernas húmedas con restos en descomposición.\nTácticas: Aprovechan su velocidad aérea para hostigar desde las alturas y lanzarse en picada sobre objetivos aislados o debilitados. Atacan con su mordisco infeccioso y se repliegan volando fuera del alcance cuerpo a cuerpo si encuentran resistencia firme.\nComportamiento: Son carroñeras voraces guiadas por el olor a putrefacción y sangre. Aunque prefieren alimentarse de cadáveres, no dudan en abalanzarse sobre criaturas heridas o agotadas, y suelen reunirse en pequeños grupos alrededor de una misma fuente de alimento."
+  },
+    {
+    "nombre": "Mantis Gigante",
+    "tipo": "Animal",
+    "tamano": "Grande",
+    "vd": "3",
+    "imagen": "img/Giant mantis.jpg",
+    "descubierto": true,
+    "descripcion": "Insectos depredadores colosales del tamaño de un caballo, con un cuerpo alargado de tonos verdes o pardos que se mimetiza casi a la perfección entre el follaje. Sus enormes patas delanteras están provistas de espinas afiladas diseñadas para atrapar e inmovilizar presas en un instante, mientras su cabeza triangular gira con precisión inquietante para seguir cada movimiento.\nHábitat: Son cazadoras de emboscada pacientes. Permanecen completamente inmóviles entre ramas o arbustos hasta que una presa pasa a su alcance; entonces se lanzan con rapidez fulminante para atraparla con sus patas delanteras y devorarla viva con sus mandíbulas, evitando soltarla mientras sigue luchando.\nComportamiento: Solitarias, territoriales y guiadas únicamente por el instinto de caza. No temen atacar criaturas de su mismo tamaño si tienen el factor sorpresa, aunque suelen replegarse volando cortas distancias si sufren heridas graves antes de asegurar a su presa."
   }]
