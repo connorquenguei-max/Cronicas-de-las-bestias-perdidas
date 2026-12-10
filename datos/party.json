@@ -2,10 +2,37 @@
   {
     "nombre": "Lucio 'El Torreón del Norte' Fridit ",
     "tipo": "Activo",
-    "tamano": "TANK MEDICO • GUARDIAN",
+    "tamano": "TANK-MEDICO • GUARDIAN",
     "vd": "",
     "imagen": "img/Lucio.jpeg",
     "descubierto": true,
-    "descripcion": "Raza: Humano\nDeidad:\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades\nEnemigos: Goblins\nHistoria:"
+    "descripcion": "Raza: Humano\nNacionalidad: Isgeri\nDeidad:\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades, Keterick Vence\nEnemigos: Goblins\nHistoria:"
+  },
+  {
+    "nombre": "Aelar Amastacia ",
+    "tipo": "Activo",
+    "tamano": "CONTROLADOR • WIZARD",
+    "vd": "",
+    "imagen": "img/Aelar Adulto.jpeg",
+    "descubierto": true,
+    "descripcion": "Raza: Elfo\nNacionalidad: Isgeri\nDeidad:Yuelral\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades, Keterick Vence\nEnemigos: Goblins\nHistoria:"
+  },
+  {
+    "nombre": "Ulrich ",
+    "tipo": "Activo",
+    "tamano": "VANGUARDIA-ARTESANO • MAGUS",
+    "vd": "",
+    "imagen": "img/Ulrich.jpeg",
+    "descubierto": true,
+    "descripcion": "Raza: Semiorco-suli\nNacionalidad: Isgeri\nDeidad:\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades, Keterick Vence\nEnemigos: Goblins\nHistoria:"
+  },
+  {
+    "nombre": "Daemon ",
+    "tipo": "Activo",
+    "tamano": "BRUISER • CHAMPION",
+    "vd": "",
+    "imagen": "img/Daemon Adulto.jpeg",
+    "descubierto": true,
+    "descripcion": "Raza: Humano\nNacionalidad: Isgeri\nDeidad:Zura\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades, Keterick Vence\nEnemigos: Goblins\nHistoria:"
   }
 ]
