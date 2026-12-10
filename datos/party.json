@@ -1,1 +1,11 @@
-
+[
+  {
+    "nombre": "Lucio 'el muro'",
+    "tipo": "Activo",
+    "tamano": "TANK MEDICO • GUARDIAN",
+    "vd": "",
+    "imagen": "img/Lucio.jpeg",
+    "descubierto": true,
+    "descripcion": "Raza: Humano\nHistoria:\nDeidad:\nFrase favorita:\nOrganizaciones y aliados: Oaken Blades\nEnemigos: Goblins"
+  }
+]
