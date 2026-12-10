@@ -96,4 +96,22 @@
     "imagen": "img/goblin commando.webp",
     "descubierto": true,
     "descripcion": "Guerreros de élite, exploradores y hostigadores que forman la vanguardia de las tribus goblin. Suelen ser más disciplinados, audaces y mejor equipados que los saqueadores comunes: visten armaduras de cuero tachonado, portan arcos cortos y empuñan el característico cortacaballos (un arma de asta diseñada específicamente para derribar jinetes), a menudo montados sobre perros goblin o lobos.\nHábitat: Campamentos tribales, bosques densos, pantanos, ruinas fronterizas y caminos donde preparan emboscadas a caravanas o patrullas.\nTacticas: Aprovechan su movilidad y alcance para hostigar sin quedar expuestos. Suelen disparar flechas desde cobertura o desde sus monturas, y cuando pasan al cuerpo a cuerpo usan su arma de asta para mantener a distancia a los enemigos, derribar monturas y reposicionarse con rapidez si intentan rodearlos.\nComportamiento: Orgullosos, temerarios y fanáticos del fuego y el caos controlado. Disfrutan demostrando su superioridad sobre otros goblins, pero mantienen el instinto de supervivencia de su especie: si el combate se vuelve claramente desfavorable o pierden a su líder, se repliegan para reagruparse y atacar de nuevo desde las sombras."
+  },
+    {
+    "nombre": "Perro Goblin",
+    "tipo": "Animal",
+    "tamano": "MEDIANO",
+    "vd": "1",
+    "imagen": "img/Goblin dog.png",
+    "descubierto": true,
+    "descripcion": "A pesar de su nombre, no son verdaderos canes, sino enormes roedores del tamaño de un perro grande, con hocicos alargados, orejas caídas y una piel casi calva, moteada y cubierta de costras. Desprenden un hedor rancio y su cuerpo produce una caspa irritante que provoca intensas reacciones alérgicas y sarpullidos al contacto con casi cualquier criatura que no sea un goblin.\nHábitat: Campamentos goblin, basurales, pantanos, alcantarillas, ruinas y bosques degradados.\nTacticas:Suelen combatir en jauría o servir como monturas ágiles para los comandos goblin. Se abalanzan para morder y hostigar en cuerpo a cuerpo, aprovechando su caspa irritante para provocar picazón y malestar que entorpecen a sus rivales.\nComportamiento:Carroñeros voraces y cobardes cuando se encuentran solos, pero agresivos en manada. Toleran el trato rudo de los goblins —quienes son inmunes a su irritante caspa— y les guardan lealtad mientras reciban sobras y carroña."
+  },
+    {
+    "nombre": "Goblin piromano",
+    "tipo": "Humanoide",
+    "tamano": "Pequeño",
+    "vd": "1",
+    "imagen": "img/Goblin Pyro.png",
+    "descubierto": true,
+    "descripcion": "Hechiceros y fanáticos del fuego que canalizan su obsesión por las llamas en magia arcana destructiva. Suelen vestir ropas chamuscadas y llenas de hollín, llevar antorchas encendidas a la cintura, bolsas de yesca y exhibir una sonrisa maníaca iluminada por chispas que brotan de sus dedos.\nHábitat: Campamentos goblin, ruinas, cavernas, bosques fronterizos y asentamientos saqueados.\nTacticas: Evitan el cuerpo a cuerpo directo mientras puedan lanzar conjuros desde media distancia. Suelen combinar aceite o grasa con hechizos incendiarios para prender fuego al terreno y a grupos de enemigos, sin preocuparse demasiado por el fuego amigo si el espectáculo vale la pena.\nComportamiento: Impulsivos, caóticos y completamente fascinados por cualquier fuente de fuego intenso. Disfrutan provocar incendios tanto en combate como fuera de él, pero si se quedan sin magia o son acorralados por guerreros resistentes a las llamas, entran en pánico y buscan huir entre el humo."
   }]
