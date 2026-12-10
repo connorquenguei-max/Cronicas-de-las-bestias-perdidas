@@ -166,7 +166,10 @@ function normalizeEntry(raw, index) {
     vdNum: parseVDNumber(vd),
     imagen,
     descubierto,
-    descripcion
+    descripcion,
+    imagen,
+  simbolo: raw.simbolo || "",
+  descubierto,
   };
 }
 
@@ -291,6 +294,9 @@ function renderGrid() {
     }
 
     const vdBadge = item.vd ? `<span class="card-vd">CR ${item.vd}</span>` : "";
+    const symbolBadge = item.simbolo
+      ? `<img class="card-symbol" src="${item.simbolo}" alt="Símbolo de ${item.nombre}" />`
+      : "";
     const imgHtml = item.imagen
       ? `<img src="${item.imagen}" alt="${item.nombre}" loading="lazy" />`
       : `<span style="font-size:2rem; opacity:0.35;">🐺</span>`;
@@ -300,6 +306,7 @@ function renderGrid() {
         <div class="card-img-wrap">
           ${imgHtml}
           ${vdBadge}
+          ${symbolBadge}
         </div>
         <div class="card-name">${item.nombre}</div>
       </article>
@@ -348,8 +355,13 @@ function renderDetail() {
       ${item.imagen ? `<img src="${item.imagen}" alt="${item.nombre}" />` : ""}
     </div>
     <div class="detail-body">
-      <h2 class="detail-title">${item.nombre}</h2>
-      ${item.tamano ? `<div class="detail-size">${item.tamano}</div>` : ""}
+      <div class="detail-header-row">
+        ${item.simbolo ? `<img class="detail-symbol" src="${item.simbolo}" alt="Símbolo de ${item.nombre}" />` : ""}
+        <div>
+          <h2 class="detail-title">${item.nombre}</h2>
+          ${item.tamano ? `<div class="detail-size">${item.tamano}</div>` : ""}
+        </div>
+      </div>
       <div class="detail-tags">
         <span class="tag-pill">${item.tipo}</span>
         ${item.vd ? `<span class="tag-pill">CR ${item.vd}</span>` : ""}
