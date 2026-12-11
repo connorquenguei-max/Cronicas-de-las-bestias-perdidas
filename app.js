@@ -86,7 +86,8 @@ const state = {
     lugares: [],
     personajes: [],
     historia: [],
-    party: []
+    party: [],
+    grimorio: []
   }
 };
 
@@ -170,13 +171,13 @@ function normalizeEntry(raw, index) {
     descripcion,
     imagen,
   simbolo: raw.simbolo || "",
-  descubierto,
+    casters: Array.isArray(raw.casters) ? raw.casters : []
   };
 }
 
 // Carga los JSON de la carpeta /datos
 async function loadAllData() {
-  const tabs = ["bestiario", "deidades", "lugares", "personajes", "historia", "party"];
+  const tabs = ["bestiario", "deidades", "lugares", "personajes", "historia", "party", "grimorio"];
 
   await Promise.all(
     tabs.map(async (tab) => {
@@ -247,7 +248,12 @@ function renderSidebar() {
     });
   });
 }
-
+const CASTER_ICONS = {
+  "Aelar": "🧙‍♂️",
+  "Ulrich": "⚡",
+  "Daemon": "🔥",
+  "Lucio": "🛡️"
+};
 function renderGrid() {
   const grid = document.getElementById("cards-grid");
   let list = getCurrentList();
@@ -298,16 +304,20 @@ function renderGrid() {
     const symbolBadge = item.simbolo
       ? `<img class="card-symbol" src="${item.simbolo}" alt="Símbolo de ${item.nombre}" />`
       : "";
+    const castersBadge = item.casters && item.casters.length
+      ? `<div class="card-casters">${item.casters.map(c => `<span class="caster-badge" title="${c}">${CASTER_ICONS[c] || c[0].toUpperCase()}</span>`).join("")}</div>`
+      : "";
     const imgHtml = item.imagen
       ? `<img src="${item.imagen}" alt="${item.nombre}" loading="lazy" />`
       : `<span style="font-size:2rem; opacity:0.35;">🐺</span>`;
 
     return `
       <article class="card ${isSelected}" data-id="${item.id}">
-        <div class="card-img-wrap">
+       <div class="card-img-wrap">
           ${imgHtml}
           ${vdBadge}
           ${symbolBadge}
+          ${castersBadge}
         </div>
         <div class="card-name">${item.nombre}</div>
       </article>
@@ -350,7 +360,9 @@ function renderDetail() {
   const formattedDesc = item.descripcion.includes("<p>")
     ? item.descripcion
     : item.descripcion.split("\n").filter(Boolean).map(p => `<p>${p}</p>`).join("");
-
+const castersDetail = item.casters && item.casters.length
+    ? `<div class="detail-casters">${item.casters.map(c => `<span class="caster-pill">${CASTER_ICONS[c] || c[0].toUpperCase()} ${c}</span>`).join("")}</div>`
+    : "";
   panel.innerHTML = `
     <div class="detail-hero">
       ${item.imagen ? `<img src="${item.imagen}" alt="${item.nombre}" />` : ""}
@@ -367,6 +379,7 @@ function renderDetail() {
         <span class="tag-pill">${item.tipo}</span>
         ${item.vd ? `<span class="tag-pill">CR ${item.vd}</span>` : ""}
       </div>
+      ${castersDetail}
       <div class="detail-desc">${formattedDesc}</div>
     </div>
   `;
