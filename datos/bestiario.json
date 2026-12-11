@@ -123,4 +123,22 @@
     "imagen": "img/Myceloid.jpg",
     "descubierto": true,
     "descripcion": "Humanoides fúngicos nacidos de cadáveres infectados por esporas parásitas. Poseen cuerpos fibrosos y gomosos de tonos violáceos o pálidos, una gran cabeza en forma de sombrero de seta y branquias o manchas que a veces emiten una tenue bioluminiscencia, rodeados por un olor húmedo a moho y esporas.\nHábitat: Cavernas húmedas, las Tierras Oscuras, ruinas subterráneas, criptas abandonadas y pantanos sombríos donde prosperan sus colonias fúngicas.\nTacticas: Suelen combatir en grupo para rodear y desgastar a los intrusos. Combinan golpes físicos con la liberación de nubes de esporas tóxicas que contagian la viruela púrpura, una enfermedad que debilita y desorienta a las víctimas durante la pelea.\nComportamiento: Territoriales en extremo, reservados y profundamente leales a su colonia. Ven a los forasteros de carne y hueso menos como rivales y más como huéspedes o abono potencial para engendrar nuevos miceloides."
+  },
+    {
+    "nombre": "Guerrero Goblin",
+    "tipo": "Humanoide",
+    "tamano": "PEQUEÑO",
+    "vd": "-1",
+    "imagen": "img/Goblin warrior.jpg",
+    "descubierto": true,
+    "descripcion": "Pequeños humanoides de piel verdosa, cabezas desproporcionadamente grandes, orejas puntiagudas y sonrisas repletas de dientes afilados. Conforman el grueso de las partidas de saqueo y las defensas tribales; suelen vestir armaduras de cuero remendadas con chatarra y empuñar arcos cortos o los característicos cortaperros, cuchillas toscas y serradas fáciles de fabricar.\nHábitat: Campamentos improvisados en bosques, pantanos, ruinas, alcantarillas y cuevas cercanas a asentamientos o caminos comerciales.\nTacticas: Evitan el combate justo uno contra uno. Prefieren atacar en superioridad numérica, hostigar con flechas desde cobertura y aprovechar su agilidad para escabullirse y reposicionarse en grupo, buscando flanquear y abrumar a objetivos aislados.\nComportamiento: Ruidosos, caóticos, glotones y fascinados por el fuego y los objetos brillantes. Se muestran audaces cuando superan en número a sus enemigos o siguen a un líder fuerte, pero se desmoralizan con facilidad y huyen en desbandada si sufren bajas rápidas."
+  },
+    {
+    "nombre": "Enjambre de Arañas",
+    "tipo": "Animal",
+    "tamano": "GRANDE",
+    "vd": "0",
+    "imagen": "img/Spider swarm.jpg",
+    "descubierto": true,
+    "descripcion": "Una masa bullente e incesante de cientos de arañas venenosas que avanzan al unísono como una alfombra oscura y susurrante. Individualmente son diminutas, pero juntas resultan abrumadoras: se cuelan por debajo de las armaduras, trepan por la ropa y saturan el espacio con un sinfín de mordeduras punzantes.\nHábitat: Cavernas húmedas, criptas abandonadas, bosques sombríos, sótanos antiguos, ruinas y nidos de arácnidos gigantes.\nTacticas: No atacan a un solo objetivo de forma convencional; en su lugar, se desplazan directamente sobre el espacio de sus presas para envolverlas y morderlas repetidamente, inoculando su veneno debilitante. Son difíciles de dañar con armas físicas normales y suelen ser especialmente vulnerables al fuego, al ácido y a los efectos de área.\nComportamiento: Actúan por puro instinto colectivo, impulsadas por el hambre o la defensa de sus sacos de huevos. Se dispersan rápidamente si sufren daño masivo por fuego o explosiones, pero persiguen sin descanso a cualquier presa desprevenida que invada su territorio."
   }]
