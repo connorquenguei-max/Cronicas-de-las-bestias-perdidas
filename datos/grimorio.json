@@ -1,1 +1,12 @@
-
+[
+  {
+    "nombre": "Runic Weapon",
+    "tipo": "Rango 1",
+    "tamano": "ARCANO • DIVINA • OCULTISTA • PRIMIGENIA •◆◆ 2 acciones",
+    "vd": "",
+    "imagen": "img/RW spell.jpg",
+    "casters": ["Aelar", "Ulrich"],
+    "descubierto": true,
+    "descripcion": "Objetivos: 1 arma desatendida o empuñada por una criatura voluntaria\nEl arma destella con magia a medida que runas temporales se graban a lo largo de su extensión. El objetivo se convierte en un arma +1 striking, obteniendo un bonificador por objeto de +1 a las tiradas de ataque y aumentando el número de dados de daño del arma a dos.\nDuracion : 1 minuto"
+  }
+]
